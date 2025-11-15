@@ -1,0 +1,1151 @@
+{
+  "generator_version": "1.0.0",
+  "generator_name": "Repo Book Generator",
+  "repo_source": "git:file:///home/user/alveo_u25_notes",
+  "repo_fingerprint": "10d63ebdf50a680db6ce27aa78cbf5bb063bd2f0",
+  "repo_name": "alveo_u25_notes",
+  "scan_timestamp": "2025-11-15T00:00:00Z",
+  "total_files_scanned": 131,
+  "text_files_count": 9,
+  "binary_files_count": 122,
+  "total_repo_bytes": 9659035,
+  "docs_created": 138,
+  "bytes_written": 227021,
+  "status": "completed",
+  "file_map": [
+    {
+      "path": "LICENSE",
+      "size": 1304,
+      "mime_type": "unknown",
+      "category": "text"
+    },
+    {
+      "path": "README.md",
+      "size": 50469,
+      "mime_type": "text/markdown",
+      "category": "text"
+    },
+    {
+      "path": "debug_log.md",
+      "size": 31118,
+      "mime_type": "text/markdown",
+      "category": "text"
+    },
+    {
+      "path": "debug_log_vitis.md",
+      "size": 10841,
+      "mime_type": "text/markdown",
+      "category": "text"
+    },
+    {
+      "path": "getallio",
+      "size": 9398,
+      "mime_type": "unknown",
+      "category": "text"
+    },
+    {
+      "path": "getallpsmio",
+      "size": 1531,
+      "mime_type": "unknown",
+      "category": "text"
+    },
+    {
+      "path": "u25_constraints.xdc",
+      "size": 2654,
+      "mime_type": "unknown",
+      "category": "text"
+    },
+    {
+      "path": "xczu19eg_ffvc1760.jtag",
+      "size": 94550,
+      "mime_type": "unknown",
+      "category": "text"
+    },
+    {
+      "path": "zynqu_arm_dap.jtag",
+      "size": 289,
+      "mime_type": "unknown",
+      "category": "text"
+    },
+    {
+      "path": "img/1.8V_Adapter.jpg",
+      "size": 33753,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/AP2182A_U17_Powers_SFP_Connectors.jpg",
+      "size": 75708,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/AlveoU25_JTAG_Connected.jpg",
+      "size": 39079,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/AlveoU25_Overview.png",
+      "size": 132962,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Alveo_U25_JTAG_Adapter_In_Use.jpg",
+      "size": 55537,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/Alveo_U25_Mode1_Pin_AC28.jpg",
+      "size": 72988,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/Alveo_U25_System.jpg",
+      "size": 57373,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/BSH111BKR_W4T-Marking.jpg",
+      "size": 36508,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/Boot_Failing_but_FSBL_Running_from_QSPI.png",
+      "size": 21409,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Connect_PERSTn_To_3.3V_Before_Running_get-all-io.jpg",
+      "size": 105364,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/Hardware_Manager_Add_Memory_Device_to_xczu19.png",
+      "size": 49345,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Hardware_Manager_Configuration_Memory_Readback.png",
+      "size": 37016,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Hardware_Manager_Programmed_but_Boot_Fails.png",
+      "size": 36775,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/JTAG_xsdb_xsct_L2_Cache_Reset_to_External_Debug_Request.png",
+      "size": 170834,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Need_to_Compile_U-Boot_Targeting_Device.png",
+      "size": 56571,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Program_Configuration_Memory_Device.png",
+      "size": 38518,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Run_gtkterm_From_Terminal.png",
+      "size": 25282,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/SAMD20_IO_Pins_after_POR_Reset.png",
+      "size": 22837,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/SAMD20_Pin27_PB14_Connects_to_D4.jpg",
+      "size": 33152,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/SAMD20_Unused_Pins.png",
+      "size": 29661,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Select_mt25qu01g-qspi-x4-single.png",
+      "size": 31532,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Tamper_Status_if_U25_Powered_when_JTAG_Connected.png",
+      "size": 8302,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Transistor_MOSFET_NCH_BSH111BK_SOT23-3_W4T-Marking.png",
+      "size": 74816,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Annotated_Pins_POR_OVERRIDE_B_and_PUDC_B.jpg",
+      "size": 78806,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Configuration_Memory_Step0-Hardware_Manager_AutoConnect.png",
+      "size": 30124,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Configuration_Memory_Step1-Add_Device.png",
+      "size": 50004,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Configuration_Memory_Step2-Choose_Device.png",
+      "size": 27707,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Configuration_Memory_Step3-Program.png",
+      "size": 64878,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Configuration_Memory_Step4-Select_Files.png",
+      "size": 36197,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Configuration_Memory_Step5-Programming_Fails.png",
+      "size": 19135,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_DIY_JTAG_Adapter.jpg",
+      "size": 68829,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_DRAM_Tests_Vitis_Upload.png",
+      "size": 75910,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_B13_Connects_to_MGTAVCC.jpg",
+      "size": 109879,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_B8_Connects_to_AP2182A_IN.jpg",
+      "size": 84869,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_B8_Power_Cycles.jpg",
+      "size": 20096,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_B9_Tracing_Attempt.jpg",
+      "size": 88870,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_A10_A11_A12-I2C.jpg",
+      "size": 97593,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_A8_A9_Tracing_Attempt.jpg",
+      "size": 69673,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x0C.png",
+      "size": 52725,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x30.png",
+      "size": 70472,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x31.png",
+      "size": 70296,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x32.png",
+      "size": 69833,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x49.png",
+      "size": 76238,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x4D_TMP411.png",
+      "size": 60807,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x4E_TMP411.png",
+      "size": 60497,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Scan.png",
+      "size": 122142,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Using_MCP2221.jpg",
+      "size": 62951,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Hardware_Manager_POR_B_Error.png",
+      "size": 81951,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_HelloWorld_Test.png",
+      "size": 26106,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_IS25WP128_FLASH_Read_then_Erase.jpg",
+      "size": 64853,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_JTAG_Connection_Tracing.jpg",
+      "size": 134305,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_JTAG_xsdb_Zynq_Communication.png",
+      "size": 83392,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_LEDs_D4-green_D5-redgreen_D6-redblue.jpg",
+      "size": 49414,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_MPSoC_DDR4_Tests_Running.png",
+      "size": 260382,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Mode1_Jumper_Mod-JTAG_Active.jpg",
+      "size": 43905,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Mode1_Jumper_Mod-Jumper.jpg",
+      "size": 63267,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Mode1_Jumper_Mod-Mode1_Connection.jpg",
+      "size": 62134,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Mode1_Jumper_Mod-Parts.jpg",
+      "size": 30368,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Mode1_Jumper_Mod-QSPI_Boot_and_Debug.jpg",
+      "size": 74126,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PCIe_9thRX_Lane08.jpg",
+      "size": 313401,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PCIe_CLOCK.jpg",
+      "size": 53176,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PCIe_JTAG_is_Connected.jpg",
+      "size": 71111,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PCIe_PERST_CLK.jpg",
+      "size": 134410,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PCIe_U27_PERSTn_Closeup.jpg",
+      "size": 46794,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PCIe_x1_Pin_Constraints.png",
+      "size": 49374,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PS_PROG_B_and_PS_INIT_B_connect_to_Debug_Connector.jpg",
+      "size": 83492,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_PS_Ultrascale_Plus_Block_Design_Diagram.png",
+      "size": 66879,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Programming_Header_has_two_JTAG_Sources.jpg",
+      "size": 63032,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_QSPI_Pin_Annotation_Attempt.jpg",
+      "size": 226953,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Quads_224_225_Closest_to_X1Y0_PCIE4.png",
+      "size": 64776,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Reset_and_Config_Pins_Measured.png",
+      "size": 103095,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_SAMD20_Reset.png",
+      "size": 4684,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_SAMD20_SWD_Signals.jpg",
+      "size": 133031,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Test_Setup.jpg",
+      "size": 50000,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Testing_UART-Debug_Connector_A8_A9.jpg",
+      "size": 71742,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_UART-Level-Shifter_I2C_MCP2221.jpg",
+      "size": 75928,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_UART_MCP2221_Voltage_Translator.png",
+      "size": 51411,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Underside_Annotated_Pins.jpg",
+      "size": 413230,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_UrJTAG_script-get-all-io_output_diffs.png",
+      "size": 47383,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_New_Application_Project_DRAM_Tests.png",
+      "size": 62584,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_01-New_Application_Project.png",
+      "size": 52070,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_02-Create_New_Platform_from_XSA.png",
+      "size": 51771,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_03-Give_Project_a_Name.png",
+      "size": 65219,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_04-Target_First_Core.png",
+      "size": 48062,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_05-Simple_UART_Output_Demo.png",
+      "size": 53067,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_06-Demo_Should_Loop_UART_Output.png",
+      "size": 80442,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_07-Right-Click_in_Assistant_to_Build_Demo.png",
+      "size": 47428,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_08-Run_Commands_in_xsct_Console.png",
+      "size": 77956,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_09-Run_Launch_Hardware_in_Assistant.png",
+      "size": 74440,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_10-Wait_for_Programming_to_Finish.png",
+      "size": 57637,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Vitis_Step_11-Allow_Overwrite_Boot_Mode.png",
+      "size": 85145,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Zynq_DRAM_Tests_4GB_Working.png",
+      "size": 92670,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_Zynq_PS_DRAM_Tests_Running.png",
+      "size": 71667,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_program_flash_Session.png",
+      "size": 212804,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/U25_xsdb_Set_Up_for_Flash_Programming.png",
+      "size": 160221,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/UrJTAG-Configuring_for_Zynq.png",
+      "size": 171678,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/UrJTAG_PS_MIO22_RXD__PS_MIO23_TXD.jpg",
+      "size": 78321,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/UrJTAG_Session_with_Zynq.png",
+      "size": 345916,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/UrJTAG_run_script-get-all-io.png",
+      "size": 19078,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Vivado_Export_Hardware_XSA.png",
+      "size": 47780,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Vivado_Export_Hardware_XSA_Include_Bitstream.png",
+      "size": 19984,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Vivado_Hardware_Manager_Close_Target.png",
+      "size": 51830,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/XCU25_XCZU19EG_FFVC1760_Banks_ug1075.png",
+      "size": 115592,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Xilinx_Platform_USB_Cable_II_lsusb_After_Update.png",
+      "size": 37502,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Xilinx_Platform_USB_Cable_II_lsusb_Initial.png",
+      "size": 16939,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_BootROM_Error_Codes.png",
+      "size": 65603,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_CSU_BootROM_Error_Codes.png",
+      "size": 179104,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_FSBL_Used_is_from_May7_2023.png",
+      "size": 41057,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_Golden_Image_Search.png",
+      "size": 179437,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_PS_Setup-DDR4.png",
+      "size": 60362,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_PS_Setup-Output_Clocks.png",
+      "size": 41789,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_PS_Setup-QSPI.png",
+      "size": 46225,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_PS_Setup-UART0.png",
+      "size": 37108,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_PS_Setup.png",
+      "size": 66003,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/Zynq_PS_with_PL-PCIe_Cannot_Meet_100ms_PCIe_Requirement.png",
+      "size": 31857,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/flashrom_Read_and_Erase_Using_CH341A_with_1.8V_Adapter.jpg",
+      "size": 64599,
+      "mime_type": "image/jpeg",
+      "category": "image"
+    },
+    {
+      "path": "img/u25uarttest_AXI_Addresses.png",
+      "size": 37123,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/u25uarttest_Block_Design.png",
+      "size": 56570,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/xsdb_CSU_Tamper_Detect.png",
+      "size": 45996,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/xsdb_Previous_BootROM_Error_was_0x92.png",
+      "size": 169948,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/xsdb_connect_updates_Platform_Cable_II_Firmware.png",
+      "size": 109894,
+      "mime_type": "image/png",
+      "category": "image"
+    },
+    {
+      "path": "img/xsdb_reset_into_JTAG_mode_fails.png",
+      "size": 114445,
+      "mime_type": "image/png",
+      "category": "image"
+    }
+  ],
+  "text_files": [
+    "LICENSE",
+    "README.md",
+    "debug_log.md",
+    "debug_log_vitis.md",
+    "getallio",
+    "getallpsmio",
+    "u25_constraints.xdc",
+    "xczu19eg_ffvc1760.jtag",
+    "zynqu_arm_dap.jtag"
+  ],
+  "binary_files": [
+    "img/1.8V_Adapter.jpg",
+    "img/AP2182A_U17_Powers_SFP_Connectors.jpg",
+    "img/AlveoU25_JTAG_Connected.jpg",
+    "img/AlveoU25_Overview.png",
+    "img/Alveo_U25_JTAG_Adapter_In_Use.jpg",
+    "img/Alveo_U25_Mode1_Pin_AC28.jpg",
+    "img/Alveo_U25_System.jpg",
+    "img/BSH111BKR_W4T-Marking.jpg",
+    "img/Boot_Failing_but_FSBL_Running_from_QSPI.png",
+    "img/Connect_PERSTn_To_3.3V_Before_Running_get-all-io.jpg",
+    "img/Hardware_Manager_Add_Memory_Device_to_xczu19.png",
+    "img/Hardware_Manager_Configuration_Memory_Readback.png",
+    "img/Hardware_Manager_Programmed_but_Boot_Fails.png",
+    "img/JTAG_xsdb_xsct_L2_Cache_Reset_to_External_Debug_Request.png",
+    "img/Need_to_Compile_U-Boot_Targeting_Device.png",
+    "img/Program_Configuration_Memory_Device.png",
+    "img/Run_gtkterm_From_Terminal.png",
+    "img/SAMD20_IO_Pins_after_POR_Reset.png",
+    "img/SAMD20_Pin27_PB14_Connects_to_D4.jpg",
+    "img/SAMD20_Unused_Pins.png",
+    "img/Select_mt25qu01g-qspi-x4-single.png",
+    "img/Tamper_Status_if_U25_Powered_when_JTAG_Connected.png",
+    "img/Transistor_MOSFET_NCH_BSH111BK_SOT23-3_W4T-Marking.png",
+    "img/U25_Annotated_Pins_POR_OVERRIDE_B_and_PUDC_B.jpg",
+    "img/U25_Configuration_Memory_Step0-Hardware_Manager_AutoConnect.png",
+    "img/U25_Configuration_Memory_Step1-Add_Device.png",
+    "img/U25_Configuration_Memory_Step2-Choose_Device.png",
+    "img/U25_Configuration_Memory_Step3-Program.png",
+    "img/U25_Configuration_Memory_Step4-Select_Files.png",
+    "img/U25_Configuration_Memory_Step5-Programming_Fails.png",
+    "img/U25_DIY_JTAG_Adapter.jpg",
+    "img/U25_DRAM_Tests_Vitis_Upload.png",
+    "img/U25_Debug_B13_Connects_to_MGTAVCC.jpg",
+    "img/U25_Debug_B8_Connects_to_AP2182A_IN.jpg",
+    "img/U25_Debug_B8_Power_Cycles.jpg",
+    "img/U25_Debug_B9_Tracing_Attempt.jpg",
+    "img/U25_Debug_Connector_A10_A11_A12-I2C.jpg",
+    "img/U25_Debug_Connector_A8_A9_Tracing_Attempt.jpg",
+    "img/U25_Debug_Connector_I2C_Dump_0x0C.png",
+    "img/U25_Debug_Connector_I2C_Dump_0x30.png",
+    "img/U25_Debug_Connector_I2C_Dump_0x31.png",
+    "img/U25_Debug_Connector_I2C_Dump_0x32.png",
+    "img/U25_Debug_Connector_I2C_Dump_0x49.png",
+    "img/U25_Debug_Connector_I2C_Dump_0x4D_TMP411.png",
+    "img/U25_Debug_Connector_I2C_Dump_0x4E_TMP411.png",
+    "img/U25_Debug_Connector_I2C_Scan.png",
+    "img/U25_Debug_Connector_I2C_Using_MCP2221.jpg",
+    "img/U25_Hardware_Manager_POR_B_Error.png",
+    "img/U25_HelloWorld_Test.png",
+    "img/U25_IS25WP128_FLASH_Read_then_Erase.jpg",
+    "img/U25_JTAG_Connection_Tracing.jpg",
+    "img/U25_JTAG_xsdb_Zynq_Communication.png",
+    "img/U25_LEDs_D4-green_D5-redgreen_D6-redblue.jpg",
+    "img/U25_MPSoC_DDR4_Tests_Running.png",
+    "img/U25_Mode1_Jumper_Mod-JTAG_Active.jpg",
+    "img/U25_Mode1_Jumper_Mod-Jumper.jpg",
+    "img/U25_Mode1_Jumper_Mod-Mode1_Connection.jpg",
+    "img/U25_Mode1_Jumper_Mod-Parts.jpg",
+    "img/U25_Mode1_Jumper_Mod-QSPI_Boot_and_Debug.jpg",
+    "img/U25_PCIe_9thRX_Lane08.jpg",
+    "img/U25_PCIe_CLOCK.jpg",
+    "img/U25_PCIe_JTAG_is_Connected.jpg",
+    "img/U25_PCIe_PERST_CLK.jpg",
+    "img/U25_PCIe_U27_PERSTn_Closeup.jpg",
+    "img/U25_PCIe_x1_Pin_Constraints.png",
+    "img/U25_PS_PROG_B_and_PS_INIT_B_connect_to_Debug_Connector.jpg",
+    "img/U25_PS_Ultrascale_Plus_Block_Design_Diagram.png",
+    "img/U25_Programming_Header_has_two_JTAG_Sources.jpg",
+    "img/U25_QSPI_Pin_Annotation_Attempt.jpg",
+    "img/U25_Quads_224_225_Closest_to_X1Y0_PCIE4.png",
+    "img/U25_Reset_and_Config_Pins_Measured.png",
+    "img/U25_SAMD20_Reset.png",
+    "img/U25_SAMD20_SWD_Signals.jpg",
+    "img/U25_Test_Setup.jpg",
+    "img/U25_Testing_UART-Debug_Connector_A8_A9.jpg",
+    "img/U25_UART-Level-Shifter_I2C_MCP2221.jpg",
+    "img/U25_UART_MCP2221_Voltage_Translator.png",
+    "img/U25_Underside_Annotated_Pins.jpg",
+    "img/U25_UrJTAG_script-get-all-io_output_diffs.png",
+    "img/U25_Vitis_New_Application_Project_DRAM_Tests.png",
+    "img/U25_Vitis_Step_01-New_Application_Project.png",
+    "img/U25_Vitis_Step_02-Create_New_Platform_from_XSA.png",
+    "img/U25_Vitis_Step_03-Give_Project_a_Name.png",
+    "img/U25_Vitis_Step_04-Target_First_Core.png",
+    "img/U25_Vitis_Step_05-Simple_UART_Output_Demo.png",
+    "img/U25_Vitis_Step_06-Demo_Should_Loop_UART_Output.png",
+    "img/U25_Vitis_Step_07-Right-Click_in_Assistant_to_Build_Demo.png",
+    "img/U25_Vitis_Step_08-Run_Commands_in_xsct_Console.png",
+    "img/U25_Vitis_Step_09-Run_Launch_Hardware_in_Assistant.png",
+    "img/U25_Vitis_Step_10-Wait_for_Programming_to_Finish.png",
+    "img/U25_Vitis_Step_11-Allow_Overwrite_Boot_Mode.png",
+    "img/U25_Zynq_DRAM_Tests_4GB_Working.png",
+    "img/U25_Zynq_PS_DRAM_Tests_Running.png",
+    "img/U25_program_flash_Session.png",
+    "img/U25_xsdb_Set_Up_for_Flash_Programming.png",
+    "img/UrJTAG-Configuring_for_Zynq.png",
+    "img/UrJTAG_PS_MIO22_RXD__PS_MIO23_TXD.jpg",
+    "img/UrJTAG_Session_with_Zynq.png",
+    "img/UrJTAG_run_script-get-all-io.png",
+    "img/Vivado_Export_Hardware_XSA.png",
+    "img/Vivado_Export_Hardware_XSA_Include_Bitstream.png",
+    "img/Vivado_Hardware_Manager_Close_Target.png",
+    "img/XCU25_XCZU19EG_FFVC1760_Banks_ug1075.png",
+    "img/Xilinx_Platform_USB_Cable_II_lsusb_After_Update.png",
+    "img/Xilinx_Platform_USB_Cable_II_lsusb_Initial.png",
+    "img/Zynq_BootROM_Error_Codes.png",
+    "img/Zynq_CSU_BootROM_Error_Codes.png",
+    "img/Zynq_FSBL_Used_is_from_May7_2023.png",
+    "img/Zynq_Golden_Image_Search.png",
+    "img/Zynq_PS_Setup-DDR4.png",
+    "img/Zynq_PS_Setup-Output_Clocks.png",
+    "img/Zynq_PS_Setup-QSPI.png",
+    "img/Zynq_PS_Setup-UART0.png",
+    "img/Zynq_PS_Setup.png",
+    "img/Zynq_PS_with_PL-PCIe_Cannot_Meet_100ms_PCIe_Requirement.png",
+    "img/flashrom_Read_and_Erase_Using_CH341A_with_1.8V_Adapter.jpg",
+    "img/u25uarttest_AXI_Addresses.png",
+    "img/u25uarttest_Block_Design.png",
+    "img/xsdb_CSU_Tamper_Detect.png",
+    "img/xsdb_Previous_BootROM_Error_was_0x92.png",
+    "img/xsdb_connect_updates_Platform_Cable_II_Firmware.png",
+    "img/xsdb_reset_into_JTAG_mode_fails.png"
+  ],
+  "errors": [],
+  "file_checksums": {},
+  "completion_timestamp": "2025-11-15 09:04:32",
+  "documentation_files": [
+    {
+      "path": "index.md",
+      "size": 5664
+    },
+    {
+      "path": "README.md",
+      "size": 9219
+    },
+    {
+      "path": "debug_log_vitis.md_kw.md",
+      "size": 5207
+    },
+    {
+      "path": "manifest.json",
+      "size": 22554
+    },
+    {
+      "path": "debug_log.md_kw.md",
+      "size": 7845
+    },
+    {
+      "path": "README.md_kw.md",
+      "size": 5575
+    },
+    {
+      "path": "keywords.md",
+      "size": 18597
+    },
+    {
+      "path": "comprehensive_book.md",
+      "size": 9270
+    },
+    {
+      "path": "getallpsmio_kw.md",
+      "size": 4395
+    },
+    {
+      "path": "u25_constraints.xdc_kw.md",
+      "size": 771
+    },
+    {
+      "path": "zynqu_arm_dap.jtag_kw.md",
+      "size": 81
+    },
+    {
+      "path": "getallio_kw.md",
+      "size": 3966
+    },
+    {
+      "path": "LICENSE_docs.md",
+      "size": 5656
+    },
+    {
+      "path": "verification_report.md",
+      "size": 7203
+    },
+    {
+      "path": "img/index.md",
+      "size": 2234
+    },
+    {
+      "path": "img/U25_Vitis_Step_05-Simple_UART_Output_Demo.png_docs.md",
+      "size": 980
+    },
+    {
+      "path": "img/U25_Vitis_Step_09-Run_Launch_Hardware_in_Assistant.png_docs.md",
+      "size": 1016
+    },
+    {
+      "path": "img/U25_PCIe_JTAG_is_Connected.jpg_docs.md",
+      "size": 920
+    },
+    {
+      "path": "img/U25_UART-Level-Shifter_I2C_MCP2221.jpg_docs.md",
+      "size": 952
+    },
+    {
+      "path": "img/Zynq_FSBL_Used_is_from_May7_2023.png_docs.md",
+      "size": 944
+    },
+    {
+      "path": "img/U25_Zynq_DRAM_Tests_4GB_Working.png_docs.md",
+      "size": 940
+    },
+    {
+      "path": "img/Vivado_Export_Hardware_XSA.png_docs.md",
+      "size": 920
+    },
+    {
+      "path": "img/U25_Quads_224_225_Closest_to_X1Y0_PCIE4.png_docs.md",
+      "size": 972
+    },
+    {
+      "path": "img/Zynq_BootROM_Error_Codes.png_docs.md",
+      "size": 912
+    },
+    {
+      "path": "img/UrJTAG_run_script-get-all-io.png_docs.md",
+      "size": 928
+    },
+    {
+      "path": "img/xsdb_Previous_BootROM_Error_was_0x92.png_docs.md",
+      "size": 961
+    },
+    {
+      "path": "img/AlveoU25_JTAG_Connected.jpg_docs.md",
+      "size": 908
+    },
+    {
+      "path": "img/xsdb_connect_updates_Platform_Cable_II_Firmware.png_docs.md",
+      "size": 1005
+    },
+    {
+      "path": "img/U25_PS_PROG_B_and_PS_INIT_B_connect_to_Debug_Connector.jpg_docs.md",
+      "size": 1032
+    },
+    {
+      "path": "img/U25_DIY_JTAG_Adapter.jpg_docs.md",
+      "size": 896
+    },
+    {
+      "path": "img/U25_IS25WP128_FLASH_Read_then_Erase.jpg_docs.md",
+      "size": 956
+    },
+    {
+      "path": "img/xsdb_CSU_Tamper_Detect.png_docs.md",
+      "size": 904
+    },
+    {
+      "path": "img/U25_xsdb_Set_Up_for_Flash_Programming.png_docs.md",
+      "size": 965
+    },
+    {
+      "path": "img/U25_JTAG_Connection_Tracing.jpg_docs.md",
+      "size": 925
+    },
+    {
+      "path": "img/U25_Debug_Connector_A10_A11_A12-I2C.jpg_docs.md",
+      "size": 956
+    },
+    {
+      "path": "img/AP2182A_U17_Powers_SFP_Connectors.jpg_docs.md",
+      "size": 948
+    },
+    {
+      "path": "img/Connect_PERSTn_To_3.3V_Before_Running_get-all-io.jpg_docs.md",
+      "size": 1009
+    },
+    {
+      "path": "img/U25_Zynq_PS_DRAM_Tests_Running.png_docs.md",
+      "size": 936
+    },
+    {
+      "path": "img/U25_Debug_Connector_I2C_Dump_0x32.png_docs.md",
+      "size": 948
+    },
+    {
+      "path": "img/U25_DRAM_Tests_Vitis_Upload.png_docs.md",
+      "size": 924
+    },
+    {
+      "path": "img/U25_PCIe_9thRX_Lane08.jpg_docs.md",
+      "size": 901
+    },
+    {
+      "path": "img/Program_Configuration_Memory_Device.png_docs.md",
+      "size": 956
+    },
+    {
+      "path": "img/U25_Debug_Connector_A8_A9_Tracing_Attempt.jpg_docs.md",
+      "size": 980
+    },
+    {
+      "path": "img/U25_Vitis_Step_08-Run_Commands_in_xsct_Console.png_docs.md",
+      "size": 1000
+    },
+    {
+      "path": "img/Zynq_PS_with_PL-PCIe_Cannot_Meet_100ms_PCIe_Requirement.png_docs.md",
+      "size": 1036
+    },
+    {
+      "path": "img/Vivado_Hardware_Manager_Close_Target.png_docs.md",
+      "size": 960
+    },
+    {
+      "path": "img/U25_Vitis_Step_03-Give_Project_a_Name.png_docs.md",
+      "size": 964
+    },
+    {
+      "path": "img/Run_gtkterm_From_Terminal.png_docs.md",
+      "size": 916
+    },
+    {
+      "path": "img/U25_Mode1_Jumper_Mod-Parts.jpg_docs.md",
+      "size": 920
+    },
+    {
+      "path": "img/U25_Vitis_New_Application_Project_DRAM_Tests.png_docs.md",
+      "size": 992
+    }
+  ],
+  "statistics": {
+    "text_files_documented": 9,
+    "binary_files_documented": 122,
+    "keyword_files_created": 9,
+    "unique_keywords": 130,
+    "folder_indexes": 2,
+    "verification_passed": true
+  }
+}
